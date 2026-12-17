@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d2e,100:00ff9c&height=210&section=header&text=Maman%20Aboubakar%20Mo%C3%AFse&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Cybersecurity%20Engineering%20Student%20%7C%20Purple%20Team%20%7C%20Offensive%20%26%20Defensive%20Security&descSize=16&descAlignY=58&animation=fadeIn" alt="Maman Aboubakar Moïse" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:0b3d2e,100:00ff9c&amp;height=210&amp;section=header&amp;text=Maman%20Aboubakar%20Mo%C3%AFse&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Cybersecurity%20Engineering%20Student%20%7C%20Purple%20Team%20%7C%20Offensive%20and%20Defensive%20Security&amp;descSize=16&amp;descAlignY=58&amp;animation=fadeIn" alt="Maman Aboubakar Moïse" width="100%"/>
 </p>
 
 <p align="center">
